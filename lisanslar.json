@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-18T20:37:38Z",
+  "updated_at": "2026-12-18T20:43:46Z",
   "licenses": {
     "2BC42A08": {
-      "durum": "kapali",
-      "bitis": "2027-01-01",
-      "mesaj": "Lisansınız yönetici tarafından durduruldu. Bilgi için iletişime geçin."
+      "durum": "aktif",
+      "bitis": "2027-01-01"
     }
   }
 }
