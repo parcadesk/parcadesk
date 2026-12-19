@@ -1,9 +1,33 @@
 {
-  "updated_at": "2026-12-18T20:44:08Z",
+  "updated_at": "2026-12-19T06:10:16Z",
   "licenses": {
     "2BC42A08": {
       "durum": "aktif",
-      "bitis": "2027-01-31"
+      "bitis": "2029-12-06"
+    },
+    "B251E340": {
+      "durum": "aktif",
+      "bitis": "2029-12-05"
+    },
+    "6D7122A2": {
+      "durum": "aktif",
+      "bitis": "2028-01-02"
+    },
+    "452FD2C4": {
+      "durum": "aktif",
+      "bitis": "2029-12-06"
+    },
+    "D8E3EC1B": {
+      "durum": "aktif",
+      "bitis": "2029-12-06"
+    },
+    "865822FA": {
+      "durum": "aktif",
+      "bitis": "2029-12-06"
+    },
+    "B7E55EF0": {
+      "durum": "aktif",
+      "bitis": "2027-12-17"
     }
   }
 }
